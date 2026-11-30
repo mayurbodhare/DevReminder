@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: devreminder-backend
+  datasource:
+    url: jdbc:postgresql://ep-cold-unit-bdcf94ak.c-8.us-east-2.aws.neon.tech/neondb?sslmode=require
+    username: neondb_owner
+    password: npg_VT0ODWdGF7Zy
+    driver-class-name: org.postgresql.Driver
+    hikari:
+#      connection-timeout: 30000
+      maximum-pool-size: 5
+      minimum-idle: 1
+#      idle-timeout: 60000
+#      max-lifetime: 300000
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
