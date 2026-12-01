@@ -2,9 +2,9 @@ spring:
   application:
     name: devreminder-backend
   datasource:
-    url: jdbc:postgresql://ep-cold-unit-bdcf94ak.c-8.us-east-2.aws.neon.tech/neondb?sslmode=require
+    url: jdbc:postgresql://ep-cold-unit-bdcf94ak.c-8.us-east-2.aws.neon.tech/leetcode_reminder?sslmode=require
     username: neondb_owner
-    password: npg_VT0ODWdGF7Zy
+    password: npg_M7GsTulQ2PYi
     driver-class-name: org.postgresql.Driver
     hikari:
 #      connection-timeout: 30000
@@ -21,3 +21,12 @@ spring:
       hibernate:
         format_sql: true
         dialect: org.hibernate.dialect.PostgreSQLDialect
+        jdbc:
+          timezone: UTC
+    open-in-view: false
+
+
+app:
+  leetcode:
+    base-url: https://leetcode.com
+    graphql-path: /graphql/
